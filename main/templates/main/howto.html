@@ -1,0 +1,15 @@
+{% extends 'main/layout.html' %}
+ {% block title %}
+   <title>How to Django</title>
+{% endblock %}
+{% block content%}
+  <h1>Django How-To’s</h1>
+    <h2>Рецепт добавления приложения в Django:</h2>
+    <ol>
+        <li>Создать приложение => python manage.py startapp <i>имя_приложения</i></li>
+        <li>Добавить приложение в settings.py => в INSTALLED_APPS = [... </li>
+        <li>Создать локальный urls.py в приложении => urlpatterns = [ - пути к страницам</li>
+        <li>Подключить URLs в основном urls.py => path('', include('main.urls')), </li>
+        <li>Создать функции views - с выводом содержания страниц</li>
+    </ol>
+{% endblock %}
