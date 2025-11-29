@@ -1,4 +1,60 @@
-<footer class="footer">
-    <p>&copy; 2025 Все права защищены</p>
-    <p>Сайт работает на Django</p>
+<footer class="custom-footer">
+    <div class="container">
+        <div class="row">
+            <!-- Лого и описание -->
+            <div class="col-lg-4 mb-4">
+                <h4 class="footer-brand">🚀 DjangoSite</h4>
+                <p class="footer-description">Создаём веб-приложения на Django с 2025 года</p>
+                <div class="social-links">
+                    <a href="#" class="social-link">📘</a>
+                    <a href="#" class="social-link">🐦</a>
+                    <a href="#" class="social-link">💼</a>
+                </div>
+            </div>
+
+            <!-- Навигация -->
+            <div class="col-lg-2 mb-4">
+                <h5 class="footer-heading">Навигация</h5>
+                <ul class="footer-links">
+                    <li><a href="{% url 'home' %}">Главная</a></li>
+                    <li><a href="{% url 'django_howtos' %}">Django How-Tos</a></li>
+                    <li><a href="{% url 'p3' %}">Страница 3</a></li>
+                    <li><a href="{% url 'p4' %}">Страница 4</a></li>
+                </ul>
+            </div>
+
+            <!-- Контакты -->
+            <div class="col-lg-3 mb-4">
+                <h5 class="footer-heading">Контакты</h5>
+                <div class="contact-info">
+                    <p>📧 hello@djangosite.ru</p>
+                    <p>📱 +7 (999) 999-99-99</p>
+                    <p>📍 Москва, Россия</p>
+                </div>
+            </div>
+
+            <!-- Технологии -->
+            <div class="col-lg-3 mb-4">
+                <h5 class="footer-heading">Технологии</h5>
+                <div class="tech-badges">
+                    <span class="tech-badge">Django</span>
+                    <span class="tech-badge">Bootstrap 5</span>
+                    <span class="tech-badge">Python</span>
+                    <span class="tech-badge">PostgreSQL</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Нижняя полоса -->
+        <div class="footer-bottom">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="copyright">&copy; 2025 DjangoSite. Все права защищены.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p class="made-with">Сделано с ❤️ на Django</p>
+                </div>
+            </div>
+        </div>
+    </div>
 </footer>

@@ -1,8 +1,99 @@
-.footer {
-    background: #2d3748;
+/* Красивый футер */
+.custom-footer {
+    background: linear-gradient(135deg, #2c3e50 0%, #3498db 100%);
     color: white;
-    text-align: center;
-    padding: 20px;
-    margin-top: 40px;
-    font-family: Arial, sans-serif;
+    padding: 50px 0 0;
+    margin-top: auto;
+    border-top: 5px solid #e74c3c;
+    box-shadow: 0 -5px 20px rgba(0,0,0,0.1);
+}
+
+.footer-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: #ecf0f1;
+}
+
+.footer-description {
+    color: #bdc3c7;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.footer-heading {
+    color: #ecf0f1;
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #e74c3c;
+    padding-bottom: 5px;
+    display: inline-block;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 8px;
+}
+
+.footer-links a {
+    color: #bdc3c7;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-links a:hover {
+    color: #e74c3c;
+    padding-left: 5px;
+}
+
+.contact-info p {
+    color: #bdc3c7;
+    margin-bottom: 8px;
+}
+
+.social-links {
+    margin-top: 15px;
+}
+
+.social-link {
+    display: inline-block;
+    margin-right: 10px;
+    font-size: 1.2rem;
+    text-decoration: none;
+    transition: transform 0.3s;
+}
+
+.social-link:hover {
+    transform: scale(1.2);
+}
+
+.tech-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tech-badge {
+    background: rgba(255,255,255,0.1);
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    color: #ecf0f1;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.1);
+    padding: 20px 0;
+    margin-top: 30px;
+}
+
+.copyright, .made-with {
+    color: #95a5a6;
+    margin: 0;
+    font-size: 0.9rem;
 }

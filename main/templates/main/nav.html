@@ -1,6 +1,26 @@
-<Ul>
-    <li><a href="{% url 'home' %}">Главная страница</a></Li>
-    <li><a href="{% url 'django_howtos' %}">Вторая страница</a></Li>
-    <li><a href="{% url 'p3' %}">Cтраница 3</a></Li>
-    <li><a href="{% url 'p4' %}">Cтраница 4</a></Li>
-</ul>
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container">
+        <a class="navbar-brand" href="{% url 'home' %}">DjangoSite</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="{% url 'home' %}">Главная</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="{% url 'django_howtos' %}">Django How-Tos</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="{% url 'p3' %}">Страница 3</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="{% url 'p4' %}">Страница 4</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
