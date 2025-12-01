@@ -1,4 +1,4 @@
-# Create your views here - I do imdex and howtos
+# Create your views here - I do index and howtos
 from django.shortcuts import render
 from django.http import HttpResponse
 

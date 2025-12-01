@@ -1,0 +1,25 @@
+<!-- news/templates/news/news.html -->
+{% extends 'main/layout.html' %}  <!-- наследуем общий дизайн -->
+
+{% block title %}Новости{% endblock %}
+
+{% block content %}
+<div class="container mt-4">
+    <h1 class="mb-4">📰 Новости</h1>
+
+    {% for post in news %}
+    <div class="card mb-3 border-0 shadow-sm">
+        <div class="card-body p-3">
+            <h5 class="card-title mb-1">{{ post.title }}</h5>
+            <i><p class="card-text text-muted mb-2 small">{{ post.short_description }}</p></i>
+            <p class="card-text mb-2">{{ post.text }}</p>
+            <small class="text-muted">{{ post.pub_date|date:"d.m.Y H:i" }}</small>
+        </div>
+    </div>
+    {% empty %}
+    <div class="alert alert-info">
+        Пока нет новостей.
+    </div>
+    {% endfor %}
+</div>
+{% endblock %}

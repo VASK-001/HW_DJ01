@@ -21,4 +21,5 @@ from django.urls import path, include  # не забывать include!  <<<<<<
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('', include('main.urls')),   # подключаем URLs из приложения main <<<<<<<<
+    path('news/', include('news.urls'))  # подкл URLs из второго П news <<<<< = "Все URL начинающиеся с /news/ передай приложению news"
 ]
